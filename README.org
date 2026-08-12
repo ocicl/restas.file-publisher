@@ -8,4 +8,4 @@ A restas module to publish static files
 | systems | restas.file-publisher |
 |---------+-------------------------------------------|
 
- 
+  
